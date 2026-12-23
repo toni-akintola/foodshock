@@ -1,0 +1,46 @@
+# Environment & caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Downloaded and generated datasets (reproduced via scripts/fetch_*.py)
+data/
+
+# Local AWS Spot runner helpers (contain personal AWS profile / SSH key paths)
+scripts/run_spot_train*.sh
+
+# Exploratory v1 scratch scripts (superseded by Benchmark v2)
+scripts/check_human_and_prices.py
+scripts/inspect_shocks.py
+scripts/scoreboard_ucdp.py
+scripts/scoreboard_matched_origin.py
+scripts/scoreboard_gbdt_stack.py
+scripts/scoreboard_gbdt_1mo.py
+scripts/build_st_time12_1mo.py
+scripts/train_map_transformer.py
+scripts/train_map_transformer_v2.py
+scripts/train_map_transformer_v3.py
+scripts/train_st_finetune.py
+scripts/paper_evaluation.py
+scripts/scoreboard.py
+scripts/scoreboard_gps.py
+scripts/scoreboard_drought.py
+scripts/scoreboard_fewsnet.py
+scripts/scoreboard_all_modalities.py
+scripts/build_map_dataset.py
+scripts/build_map_dataset_matched.py
+scripts/build_st_time12.py
+
+# Experiment outputs, CatBoost logs, and binary arrays
+experiments/
+catboost_info/
+*.npy
+*.npz
+*.pt
+*.ckpt
+*.log
+COMPETITIVE_BENCHMARK.md
+CONFLICT_GENERALIZATION.md
+EXPERIMENT_RESULTS.md
+GENERALIZATION_EXTENSION.md
